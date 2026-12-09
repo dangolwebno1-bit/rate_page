@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<title>금리표</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+
+  <!-- 잠금 화면 -->
+  <section id="lock" class="view">
+    <div class="lockbox">
+      <div class="lockicon" aria-hidden="true">🔒</div>
+      <h1>금리표</h1>
+      <p class="muted">비밀번호를 입력하세요</p>
+      <form id="lockForm" autocomplete="off">
+        <input type="password" id="pw" placeholder="비밀번호" autocomplete="current-password" required>
+        <button type="submit" id="unlockBtn">열기</button>
+      </form>
+      <p id="lockMsg" class="msg" role="alert"></p>
+      <button type="button" class="link" id="toSetup">처음 설정 · 비밀번호 바꾸기</button>
+    </div>
+  </section>
+
+  <!-- 처음 설정: 비밀번호 → 휴대폰 버튼용 설정 코드 -->
+  <section id="setup" class="view" hidden>
+    <div class="lockbox">
+      <h1>처음 설정</h1>
+      <p class="muted">이 화면을 열 비밀번호를 정하면, 휴대폰 버튼에 넣을 <b>설정 코드</b>가 만들어집니다.</p>
+      <form id="setupForm" autocomplete="off">
+        <input type="password" id="pw1" placeholder="새 비밀번호 (10자 이상)" autocomplete="new-password" required>
+        <input type="password" id="pw2" placeholder="한 번 더" autocomplete="new-password" required>
+        <button type="submit" id="setupBtn">설정 코드 만들기</button>
+      </form>
+      <p id="setupMsg" class="msg" role="alert"></p>
+      <div id="codeBox" hidden>
+        <p class="muted">아래 코드를 HTTP Shortcuts 의 Global Variable <b>rp_key</b> 값으로 붙여넣고, 버튼을 한 번 누르세요.</p>
+        <textarea id="code" readonly rows="4"></textarea>
+        <button type="button" id="copyBtn">복사</button>
+        <p class="warn">이 코드는 비밀번호와 같습니다. 다른 곳에 저장하거나 보내지 마세요.</p>
+      </div>
+      <button type="button" class="link" id="toLock">← 돌아가기</button>
+    </div>
+  </section>
+
+  <!-- 금리표 -->
+  <section id="main" class="view" hidden>
+    <div class="date">
+      <small>기준일</small><b id="asof"></b>
+      <span id="updated"></span>
+    </div>
+    <div class="tabs" role="tablist">
+      <button type="button" class="tab on" data-tab="mort">주택담보대출</button>
+      <button type="button" class="tab" data-tab="jeonse">전세자금대출</button>
+    </div>
+    <div id="p-mort" class="panel">
+      <div class="seg">
+        <button type="button" class="on" data-row="매매">매매(구입)</button>
+        <button type="button" data-row="가계">가계(생활안정)</button>
+      </div>
+      <div class="card"><h2>주택담보대출<em id="mortSub"></em></h2><div id="mortTable"></div></div>
+    </div>
+    <div id="p-jeonse" class="panel" hidden></div>
+    <p class="foot" id="foot"></p>
+    <button type="button" class="link" id="lockBtn">잠그기</button>
+  </section>
+
+</div>
+<script src="app.js"></script>
+</body>
+</html>

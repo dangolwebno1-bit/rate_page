@@ -1,0 +1,48 @@
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;font-family:-apple-system,"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;background:#f4f5f7;color:#1b1f24;font-size:14px}
+.wrap{max-width:720px;margin:0 auto;padding:16px 12px 32px}
+button{font:inherit;cursor:pointer}
+
+/* 잠금 / 설정 */
+.lockbox{max-width:360px;margin:12vh auto 0;background:#fff;border-radius:16px;padding:28px 22px;box-shadow:0 1px 3px rgba(0,0,0,.06);text-align:center}
+.lockicon{font-size:30px}
+h1{font-size:20px;margin:6px 0 4px}
+.muted{color:#6b7684;font-size:13px;line-height:1.55;margin:0 0 16px}
+input[type=password],textarea{width:100%;padding:13px 14px;border:1px solid #d5d9df;border-radius:10px;font-size:15px;margin-bottom:10px;font-family:inherit}
+textarea{font-family:ui-monospace,Consolas,monospace;font-size:12px;word-break:break-all;resize:none}
+form button,#copyBtn{width:100%;padding:13px;border:0;border-radius:10px;background:#14213d;color:#fff;font-weight:700;font-size:15px}
+form button:disabled{opacity:.6}
+.msg{min-height:18px;color:#d6336c;font-size:13px;margin:10px 0 0}
+.warn{color:#b35c00;font-size:12px;margin:10px 0 0}
+.link{background:none;border:0;color:#6b7684;font-size:13px;margin-top:14px;text-decoration:underline}
+#main .link{display:block;margin:14px auto 0}
+
+/* 금리표 */
+.date{background:#14213d;color:#fff;border-radius:14px;padding:14px 16px;margin-bottom:14px}
+.date small{display:block;opacity:.7;font-size:12px}
+.date b{font-size:20px;letter-spacing:-.3px}
+.date span{float:right;font-size:12px;opacity:.7;margin-top:6px}
+.tabs{display:flex;gap:6px;margin-bottom:12px}
+.tab{flex:1;padding:11px 0;border:0;border-radius:10px;background:#e3e6eb;font-weight:700;color:#55606e}
+.tab.on{background:#14213d;color:#fff}
+.seg{display:flex;gap:4px;background:#e3e6eb;padding:3px;border-radius:9px;margin:0 0 10px}
+.seg button{flex:1;padding:7px 0;border:0;border-radius:7px;background:none;font-weight:700;font-size:13px;color:#55606e}
+.seg button.on{background:#fff;color:#14213d;box-shadow:0 1px 2px rgba(0,0,0,.12)}
+.card{background:#fff;border-radius:14px;padding:12px 10px;margin-bottom:12px;box-shadow:0 1px 2px rgba(0,0,0,.05)}
+h2{font-size:15px;margin:2px 4px 10px}
+h2 em{font-style:normal;font-weight:400;color:#7a8594;font-size:12px;margin-left:4px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th{font-size:11px;font-weight:600;color:#7a8594;padding:6px 2px;border-bottom:1px solid #e6e8ec;line-height:1.25}
+td{text-align:center;padding:10px 2px;border-bottom:1px solid #f0f1f3;font-weight:600}
+tr:last-child td{border-bottom:0}
+.bk{text-align:left;white-space:nowrap;padding-left:4px;width:64px}
+td.bk i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:1px}
+td.bk sup{color:#b35c00;font-size:9px;margin-left:2px}
+td.na{color:#c3c8cf;font-weight:400}
+td.best{color:#d6336c}
+.foot{font-size:11.5px;color:#7a8594;line-height:1.6;margin:4px 4px 0}
+.foot b{color:#d6336c}
+.foot .old{color:#b35c00}
+.c-kb{background:#f5b800}.c-shinhan{background:#0046ff}.c-hana{background:#00927a}
+.c-woori{background:#0067ac}.c-nh{background:#00a651}.c-ibk{background:#1e4fa0}
